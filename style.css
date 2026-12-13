@@ -1,0 +1,170 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Design */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #38bdf8;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+/* Search Section */
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    width: 65%;
+    padding: 15px;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    background: #1e293b;
+    color: white;
+}
+
+.search-section input::placeholder {
+    color: #94a3b8;
+}
+
+.search-section button {
+    padding: 15px 25px;
+    background: #0ea5e9;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-section button:hover {
+    background: #0284c7;
+    transform: translateY(-3px);
+}
+
+/* Error Message */
+#errorMessage {
+    text-align: center;
+    color: #f87171;
+    margin-bottom: 20px;
+}
+
+/* Welcome and Weather Card */
+.welcome {
+    text-align: center;
+    background: #1e293b;
+    padding: 40px 20px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+
+.welcome:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+}
+
+.welcome h2 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.welcome p {
+    color: #cbd5e1;
+}
+
+/* Forecast Section */
+#forecastSection {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+/* Forecast Cards */
+.forecast-card {
+    text-align: center;
+    background: #1e293b;
+    padding: 25px 15px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.7);
+}
+
+.forecast-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.forecast-card p {
+    color: #cbd5e1;
+    margin-bottom: 6px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .search-section input,
+    .search-section button {
+        width: 100%;
+    }
+
+    #forecastSection {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

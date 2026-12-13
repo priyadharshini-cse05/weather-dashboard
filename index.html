@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌦️ Weather Dashboard</h1>
+            <p>Check real-time weather around the world</p>
+        </header>
+
+        <section class="search-section">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="errorMessage"></p>
+
+        <main id="weatherContainer">
+
+            <div class="welcome">
+                <h2>Welcome!</h2>
+                <p>Search for a city to see its weather.</p>
+            </div>
+
+        </main>
+
+        <section id="forecastSection"></section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
